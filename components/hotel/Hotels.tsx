@@ -5,12 +5,12 @@ import { hotels, type Hotel } from "@/data/hotels";
 import { useM } from "@/i18n/use-messages";
 import { hotelMessages } from "@/i18n/messages/hotel";
 
-/** Come l'elenco dell'agenzia: dalle cinque stelle al residence. */
+/** Dal più economico al più caro: residence, poi da tre a cinque stelle. */
 const groups = [
-  { key: "five", match: (h: Hotel) => h.category === "hotel" && h.stars === 5 },
-  { key: "four", match: (h: Hotel) => h.category === "hotel" && h.stars === 4 },
-  { key: "three", match: (h: Hotel) => h.category === "hotel" && h.stars === 3 },
   { key: "residence", match: (h: Hotel) => h.category === "residence" },
+  { key: "three", match: (h: Hotel) => h.category === "hotel" && h.stars === 3 },
+  { key: "four", match: (h: Hotel) => h.category === "hotel" && h.stars === 4 },
+  { key: "five", match: (h: Hotel) => h.category === "hotel" && h.stars === 5 },
 ] as const;
 
 export default function Hotels() {
