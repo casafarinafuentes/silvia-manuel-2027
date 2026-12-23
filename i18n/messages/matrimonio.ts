@@ -94,8 +94,8 @@ export const matrimonioMessages = {
     parking: {
       title: p("Parcheggio e navetta", "Estacionamiento y transporte"),
       content: p(
-        "Stiamo predisponendo un'area di parcheggio dedicata con un servizio navetta che vi porterà direttamente alla location.",
-        "Estamos preparando un área de estacionamiento exclusiva con un servicio de transporte que los llevará directamente al lugar.",
+        "Alla location i parcheggi sono pochi: vi consigliamo la navetta, che partirà da un parcheggio comodo per gli hotel e vi riporterà indietro a fine serata.",
+        "En el lugar hay poco estacionamiento: les recomendamos el transporte, que saldrá de un estacionamiento cómodo para los hoteles y los llevará de vuelta al final de la noche.",
       ),
     },
     kids: {

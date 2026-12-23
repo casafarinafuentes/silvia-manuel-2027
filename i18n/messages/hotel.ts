@@ -31,8 +31,8 @@ export const hotelMessages = {
       "Para que su estadía en Cerdeña sea aún más agradable, hemos seleccionado algunos hoteles en Cannigione y sus hermosos alrededores. Les sugerimos reservar con anticipación, ya que junio es una de las épocas más solicitadas para visitar la isla. Ya sea que prefieran la comodidad de un resort, el ambiente íntimo de un hotel boutique o la practicidad de un residence, esperamos que estas propuestas les ayuden a elegir el lugar ideal para alojarse y disfrutar estos días especiales junto a nosotros.",
     ),
     group: p(
-      "Gli hotel non ci hanno dato una convenzione, ma applicano una tariffa dedicata ai gruppi: per questo vi chiediamo di indicare la vostra preferenza già nella conferma di presenza. Per chi alloggia in questi hotel è prevista una navetta da e per la location.",
-      "Los hoteles no nos han dado un convenio, pero aplican una tarifa especial para grupos: por eso les pedimos que indiquen su preferencia ya al confirmar su asistencia. Para quienes se alojen en estos hoteles habrá un servicio de transporte de ida y vuelta al lugar.",
+      "Potete prenotare direttamente sul sito dell'hotel che preferite: prima lo fate, meno spendete. Il giorno del matrimonio ci sarà una navetta da e per la location, con partenza da un punto di ritrovo comodo per gli hotel.",
+      "Pueden reservar directamente en el sitio del hotel que prefieran: cuanto antes lo hagan, menos gastan. El día de la boda habrá un transporte de ida y vuelta al lugar, con salida desde un punto de encuentro cómodo para los hoteles.",
     ),
   },
 
@@ -44,7 +44,7 @@ export const hotelMessages = {
   },
 
   card: {
-    shuttle: p("Navetta inclusa", "Transporte incluido"),
+    shuttle: p("Navetta disponibile", "Transporte disponible"),
     stars: p("{n} stelle", "{n} estrellas"),
     superior: p("3 stelle superior", "3 estrellas superior"),
     residence: p("Residence · suite e appartamenti", "Residence · suites y apartamentos"),
@@ -61,8 +61,8 @@ export const hotelMessages = {
 
   priceNote: {
     text: p(
-      "Prezzi indicativi per 2 persone e 2 notti (11–13 giugno 2027), nella camera doppia più economica trovata su Booking.com ed Expedia il 1° novembre 2026, tasse incluse. Sono stime: le tariffe cambiano con la disponibilità e il prezzo definitivo dipende dalla tariffa per il gruppo.",
-      "Precios orientativos para 2 personas y 2 noches (11–13 de junio de 2027), en la habitación doble más económica encontrada en Booking.com y Expedia el 1 de noviembre de 2026, impuestos incluidos. Son estimaciones: las tarifas cambian según la disponibilidad y el precio definitivo depende de la tarifa para el grupo.",
+      "Prezzi indicativi per 2 persone e 2 notti (11–13 giugno 2027), nella camera doppia più economica trovata su Booking.com ed Expedia il 1° novembre 2026, tasse incluse. Sono stime: le tariffe cambiano con la disponibilità.",
+      "Precios orientativos para 2 personas y 2 noches (11–13 de junio de 2027), en la habitación doble más económica encontrada en Booking.com y Expedia el 1 de noviembre de 2026, impuestos incluidos. Son estimaciones: las tarifas cambian según la disponibilidad.",
     ),
     photos: p(
       "Fotografie dai siti ufficiali degli hotel.",
@@ -73,12 +73,12 @@ export const hotelMessages = {
   navetta: {
     title: p("Servizio navetta", "Servicio de transporte"),
     text: p(
-      "Per gli ospiti che soggiorneranno negli hotel che vi consigliamo,\nsarà disponibile una navetta dedicata da e per la location del matrimonio.",
-      "Para los invitados que se alojen en los hoteles que les recomendamos,\nhabrá un servicio de transporte exclusivo de ida y vuelta al lugar de la boda.",
+      "La navetta partirà da un parcheggio in una posizione comoda per gli hotel: ci si ritrova tutti lì e vi portiamo alla location, andata e ritorno.\nVe la consigliamo: vi godete la serata senza pensare a guidare e non rischiate di restare senza posto auto, perché alla location i parcheggi sono pochi.",
+      "El transporte saldrá de un estacionamiento en una ubicación cómoda para los hoteles: nos encontramos todos ahí y los llevamos al lugar, ida y vuelta.\nSe lo recomendamos: disfrutan la noche sin pensar en manejar y no corren el riesgo de quedarse sin estacionamiento, porque en el lugar hay pocos.",
     ),
     note: p(
-      "Gli orari saranno comunicati nei giorni precedenti all'evento.",
-      "Los horarios se comunicarán en los días previos al evento.",
+      "Il punto di ritrovo e gli orari saranno comunicati prima dell'evento.",
+      "El punto de encuentro y los horarios se comunicarán antes del evento.",
     ),
   },
 
@@ -87,37 +87,27 @@ export const hotelMessages = {
     title: p("Dormire a Cannigione, in tre passi", "Alojarse en Cannigione, en tres pasos"),
     steps: [
       {
-        title: p("Confermi la presenza", "Confirmas tu asistencia"),
+        title: p("Scegli dove dormire", "Eliges dónde alojarte"),
         text: p(
-          "Nel modulo RSVP indichi l'hotel che preferisci, oppure che ti organizzi da solo. Serve solo a farci un'idea: non è ancora una prenotazione.",
-          "En el formulario RSVP indicas el hotel que prefieres, o que te organizas por tu cuenta. Solo nos sirve para tener una idea: todavía no es una reserva.",
+          "Guarda gli hotel qui sotto, oppure cerca una casa su Airbnb o Booking nelle zone vicine.",
+          "Mira los hoteles aquí abajo, o busca una casa en Airbnb o Booking en las zonas cercanas.",
         ),
       },
       {
-        title: p("Il {date} contattiamo gli hotel", "El {date} contactamos a los hoteles"),
+        title: p("Prenoti il prima possibile", "Reservas lo antes posible"),
         text: p(
-          "Comunichiamo a ogni struttura il numero certo di persone, così possono riservare le camere e proporci la tariffa per il gruppo.",
-          "Le comunicamos a cada alojamiento el número exacto de personas, para que puedan reservar las habitaciones y proponernos la tarifa para el grupo.",
+          "Prenoti direttamente sul sito dell'hotel. Prima lo fai, più scelta hai e meno spendi: avvicinandosi a giugno i prezzi salgono e le camere finiscono.",
+          "Reservas directamente en el sitio del hotel. Cuanto antes lo hagas, más opciones tienes y menos gastas: al acercarse junio los precios suben y las habitaciones se agotan.",
         ),
       },
       {
-        title: p("Ricevi le indicazioni per prenotare", "Recibes las indicaciones para reservar"),
+        title: p("Confermi entro il {date}", "Confirmas antes del {date}"),
         text: p(
-          "Gli hotel ci diranno come procedere (per esempio un link personale per prenotare e pagare). Te lo giriamo non appena disponibile.",
-          "Los hoteles nos dirán cómo proceder (por ejemplo, un enlace personal para reservar y pagar). Te lo enviamos apenas esté disponible.",
+          "Nel modulo RSVP ci indichi dove dormirai: ci serve per organizzare la navetta.",
+          "En el formulario RSVP nos indicas dónde te alojarás: nos sirve para organizar el transporte.",
         ),
       },
     ],
-    lateTitle: p("Confermi dopo il {date}?", "¿Confirmas después del {date}?"),
-    lateText: p(
-      "Puoi farlo comunque, ma gli hotel saranno già stati contattati:",
-      "Puedes hacerlo igualmente, pero los hoteles ya habrán sido contactados:",
-    ),
-    lateLink: p("scrivici", "escríbenos"),
-    lateEnd: p(
-      "e cerchiamo insieme una soluzione, compatibilmente con le disponibilità.",
-      "y buscamos juntos una solución, según la disponibilidad.",
-    ),
   },
 
   faq: {
@@ -126,29 +116,29 @@ export const hotelMessages = {
       {
         question: p("C'è una convenzione con gli hotel?", "¿Hay un convenio con los hoteles?"),
         answer: p(
-          "No. Gli hotel non ci hanno dato una convenzione: hanno una tariffa dedicata solo per i gruppi. Per questo raccogliamo le preferenze con la conferma di presenza e il {date} comunichiamo loro il numero certo di persone.",
-          "No. Los hoteles no nos han dado un convenio: tienen una tarifa especial solo para grupos. Por eso recopilamos las preferencias con la confirmación de asistencia y el {date} les comunicamos el número exacto de personas.",
+          "No. Ognuno prenota direttamente con l'hotel: vi consigliamo di farlo il prima possibile, perché avvicinandosi a giugno i prezzi salgono.",
+          "No. Cada uno reserva directamente con el hotel: les recomendamos hacerlo lo antes posible, porque al acercarse junio los precios suben.",
         ),
       },
       {
-        question: p("Posso prenotare per conto mio?", "¿Puedo reservar por mi cuenta?"),
+        question: p("Posso dormire altrove?", "¿Puedo alojarme en otro lugar?"),
         answer: p(
-          "Certo. Nel modulo RSVP puoi scegliere \"Mi organizzo autonomamente\" e prenotare dove preferisci, anche direttamente sul sito dell'hotel.",
-          "Por supuesto. En el formulario RSVP puedes elegir \"Me organizo por mi cuenta\" y reservar donde prefieras, incluso directamente en el sitio del hotel.",
+          "Certo. Nel modulo RSVP puoi scegliere \"Mi organizzo autonomamente\" e prenotare dove preferisci, per esempio su Airbnb o Booking.",
+          "Por supuesto. En el formulario RSVP puedes elegir \"Me organizo por mi cuenta\" y reservar donde prefieras, por ejemplo en Airbnb o Booking.",
         ),
       },
       {
         question: p("Quanto costano gli hotel?", "¿Cuánto cuestan los hoteles?"),
         answer: p(
-          "Sotto ogni struttura trovi un prezzo indicativo a notte, ricavato dalle tariffe pubbliche per il 12 giugno 2027. Dove non c'è ancora, le tariffe 2027 non sono state pubblicate. Il prezzo definitivo dipende dalla tariffa che ci verrà proposta per il gruppo.",
-          "Debajo de cada alojamiento encuentras un precio orientativo por noche, obtenido de las tarifas públicas para el 12 de junio de 2027. Donde no aparece, las tarifas 2027 aún no se han publicado. El precio definitivo depende de la tarifa que nos propongan para el grupo.",
+          "Sotto ogni struttura trovi un prezzo indicativo a notte, ricavato dalle tariffe pubbliche per il 12 giugno 2027. Dove non c'è ancora, le tariffe 2027 non sono state pubblicate. Il prezzo definitivo è quello che trovi al momento della prenotazione.",
+          "Debajo de cada alojamiento encuentras un precio orientativo por noche, obtenido de las tarifas públicas para el 12 de junio de 2027. Donde no aparece, las tarifas 2027 aún no se han publicado. El precio definitivo es el que encuentras al momento de reservar.",
         ),
       },
       {
         question: p("C'è la navetta?", "¿Hay transporte?"),
         answer: p(
-          "Sì: per chi alloggia negli hotel che vi consigliamo è prevista una navetta dedicata da e per la location. Gli orari saranno comunicati nei giorni precedenti al matrimonio.",
-          "Sí: para quienes se alojen en los hoteles que les recomendamos habrá un transporte exclusivo de ida y vuelta al lugar. Los horarios se comunicarán en los días previos a la boda.",
+          "Sì, da e per la location. Non parte dai singoli hotel, ma da un parcheggio in una posizione comoda per raggiungerlo. Vi comunicheremo il punto di ritrovo e gli orari prima del matrimonio.",
+          "Sí, de ida y vuelta al lugar. No sale de cada hotel, sino de un estacionamiento en una ubicación cómoda para llegar. Les comunicaremos el punto de encuentro y los horarios antes de la boda.",
         ),
       },
       {

@@ -53,12 +53,12 @@ export const rsvpMessages = {
     lodging: {
       legend: p("Dove dormirai?", "¿Dónde te alojarás?"),
       pastDeadline: p(
-        "Il termine per segnalare l'alloggio ({date}) è passato: gli hotel sono già stati contattati. Scrivici e vediamo insieme cosa è ancora disponibile.",
-        "El plazo para indicar el alojamiento ({date}) ya pasó: los hoteles ya fueron contactados. Escríbenos y vemos juntos qué sigue disponible.",
+        "Il termine per segnalare l'alloggio ({date}) è passato. Scrivici dove dormirai, così ne teniamo conto per la navetta.",
+        "El plazo para indicar el alojamiento ({date}) ya pasó. Escríbenos dónde te alojarás, así lo tenemos en cuenta para el transporte.",
       ),
       note: p(
-        "Non c'è una convenzione: il {date} diremo agli hotel quante persone siamo e vi gireremo le indicazioni per prenotare.",
-        "No hay un convenio: el {date} les diremos a los hoteles cuántas personas somos y les enviaremos las indicaciones para reservar.",
+        "Ci serve per organizzare la navetta. Non è una prenotazione: la camera va prenotata direttamente con l'hotel, meglio se il prima possibile.",
+        "Nos sirve para organizar el transporte. No es una reserva: la habitación se reserva directamente con el hotel, mejor lo antes posible.",
       ),
       seeHotels: p("Vedi gli hotel", "Ver los hoteles"),
       label: p("Alloggio", "Alojamiento"),

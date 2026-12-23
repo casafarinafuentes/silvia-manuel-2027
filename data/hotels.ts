@@ -4,16 +4,15 @@ import { p, type Pair } from "../i18n/pair.ts";
  * Alberghi consigliati a Cannigione.
  *
  * Selezione dell'agenzia (Bespoke Team, novembre 2026). Nessuna
- * convenzione: gli hotel applicano una tariffa dedicata solo ai gruppi,
- * quindi il 12 marzo comunichiamo loro il numero certo di persone
- * (raccolto con l'RSVP) e poi girerete la prenotazione agli ospiti.
+ * convenzione né tariffa di gruppo: ogni ospite prenota direttamente con
+ * l'hotel. La preferenza raccolta con l'RSVP serve per la navetta.
  *
  * `price`: stima per camera doppia a notte, ricavata dalle tariffe
  * pubbliche di Booking.com ed Expedia per 2 adulti, 2 notti
  * (11-13 giugno 2027), rilevate il 1° novembre 2026, tasse incluse. Si
  * arrotonda per difetto alla decina. `null` dove le tariffe 2027 non
  * erano ancora pubblicate: meglio nessun numero che uno inventato.
- * DA RIVEDERE quando gli hotel mandano i prezzi del gruppo.
+ * DA RIVEDERE quando gli hotel pubblicano le tariffe 2027.
  *
  * `id` è salvato nel database con la conferma: non cambiarlo dopo che
  * sono arrivate le prime risposte.

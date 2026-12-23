@@ -74,8 +74,8 @@ export const travelMessages = {
   plane: {
     title: p("In aereo", "En avión"),
     lead: p(
-      "Il più veloce, ma all'arrivo serve un'auto a noleggio: prenotatela insieme al volo.",
-      "Es lo más rápido, pero al llegar se necesita un auto de alquiler: resérvenlo junto con el vuelo.",
+      "Il più veloce, ma all'arrivo serve un'auto a noleggio: vi daremo presto indicazioni.",
+      "Es lo más rápido, pero al llegar se necesita un auto de alquiler: pronto les daremos indicaciones.",
     ),
     airports: [
       {
@@ -125,8 +125,8 @@ export const travelMessages = {
       "Tiempos orientativos en auto, sin tráfico.",
     ),
     wedding: p(
-      "Il giorno del matrimonio stiamo predisponendo un parcheggio con navetta fino alla location.",
-      "El día de la boda estamos preparando un estacionamiento con transporte hasta el lugar.",
+      "Il giorno del matrimonio, però, vi consigliamo la navetta: alla location i parcheggi sono pochi.",
+      "El día de la boda, en cambio, les recomendamos el transporte: en el lugar hay poco estacionamiento.",
     ),
   },
 
@@ -134,8 +134,8 @@ export const travelMessages = {
     eyebrow: p("Aggiornamenti", "Novedades"),
     title: p("Restiamo in contatto", "Sigamos en contacto"),
     text: p(
-      "Abbiamo creato un gruppo WhatsApp in cui scriviamo solo noi: novità sul sito, offerte degli hotel, promemoria per le scadenze. Niente chiacchiere, solo le cose importanti.",
-      "Creamos un grupo de WhatsApp donde solo escribimos nosotros: novedades del sitio, ofertas de hoteles, recordatorios de plazos. Nada de charlas, solo lo importante.",
+      "Abbiamo creato un gruppo WhatsApp in cui scriviamo solo noi: novità sul sito, consigli per il viaggio, promemoria per le scadenze. Niente chiacchiere, solo le cose importanti.",
+      "Creamos un grupo de WhatsApp donde solo escribimos nosotros: novedades del sitio, consejos para el viaje, recordatorios de plazos. Nada de charlas, solo lo importante.",
     ),
     cta: p("Entra nel gruppo WhatsApp", "Únete al grupo de WhatsApp"),
   },

@@ -1,6 +1,5 @@
 import { useLocale } from "next-intl";
 
-import { Link } from "@/i18n/navigation";
 import { fill } from "@/i18n/pair";
 import { rsvpDeadlineLabel } from "@/lib/rsvp/deadline";
 import Section from "@/components/ui/Section";
@@ -39,20 +38,6 @@ export default function HowItWorks() {
               </li>
             ))}
           </ol>
-
-          <p className="mt-12 max-w-3xl border-t border-border pt-6 text-sm leading-7 text-secondary">
-            <strong className="font-medium text-primary">
-              {fill(how.lateTitle, { date })}
-            </strong>{" "}
-            {how.lateText}
-            <Link
-              href="/rsvp#contatti"
-              className="mx-1 underline underline-offset-4"
-            >
-              {how.lateLink}
-            </Link>{" "}
-            {how.lateEnd}
-          </p>
         </div>
       </div>
     </Section>
