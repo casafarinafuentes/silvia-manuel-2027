@@ -51,9 +51,9 @@ export type ParseResult =
 
 export type ParseOptions = {
   /**
-   * Prima della scadenza chi partecipa deve indicare l'alloggio (anche
-   * "mi organizzo da solo"): serve per comunicare il numero agli hotel.
-   * Dopo la scadenza la scelta non viene più richiesta né salvata.
+   * Rende obbligatorio l'alloggio (anche "mi organizzo da solo"). Il
+   * modulo non lo chiede più: senza questa opzione la scelta non viene
+   * né richiesta né salvata.
    */
   hotelRequired?: boolean;
   /** Lingua dei messaggi di errore (di default l'italiano). */

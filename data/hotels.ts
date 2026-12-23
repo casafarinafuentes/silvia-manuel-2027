@@ -5,7 +5,7 @@ import { p, type Pair } from "../i18n/pair.ts";
  *
  * Selezione dell'agenzia (Bespoke Team, novembre 2026). Nessuna
  * convenzione né tariffa di gruppo: ogni ospite prenota direttamente con
- * l'hotel. La preferenza raccolta con l'RSVP serve per la navetta.
+ * l'hotel, e l'RSVP non chiede più dove si dorme.
  *
  * `price`: stima per camera doppia a notte, ricavata dalle tariffe
  * pubbliche di Booking.com ed Expedia per 2 adulti, 2 notti
@@ -19,9 +19,8 @@ import { p, type Pair } from "../i18n/pair.ts";
  */
 
 /**
- * Interruttore della sezione hotel: pagina /hotel e domanda "Dove
- * dormirai?" nel modulo RSVP. Per spegnerla basta rimetterla a `false`
- * (e togliere le voci da data/navigation.ts, data/homeCards.ts e
+ * Interruttore della sezione hotel nella pagina Viaggio & Hotel. Per
+ * spegnerla basta rimetterla a `false` (e togliere le voci da data/navigation.ts, data/homeCards.ts e
  * app/sitemap.ts).
  */
 export const HOTEL_SECTION_ENABLED = true;

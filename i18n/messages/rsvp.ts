@@ -50,24 +50,6 @@ export const rsvpMessages = {
     guests: p("Numero invitati", "Número de invitados"),
     guestsLess: p("Una persona in meno", "Una persona menos"),
     guestsMore: p("Una persona in più", "Una persona más"),
-    lodging: {
-      legend: p("Dove dormirai?", "¿Dónde te alojarás?"),
-      pastDeadline: p(
-        "Il termine per segnalare l'alloggio ({date}) è passato. Scrivici dove dormirai, così ne teniamo conto per la navetta.",
-        "El plazo para indicar el alojamiento ({date}) ya pasó. Escríbenos dónde te alojarás, así lo tenemos en cuenta para el transporte.",
-      ),
-      note: p(
-        "Ci serve per organizzare la navetta. Non è una prenotazione: la camera va prenotata direttamente con l'hotel, meglio se il prima possibile.",
-        "Nos sirve para organizar el transporte. No es una reserva: la habitación se reserva directamente con el hotel, mejor lo antes posible.",
-      ),
-      seeHotels: p("Vedi gli hotel", "Ver los hoteles"),
-      label: p("Alloggio", "Alojamiento"),
-      selfArranged: p("Mi organizzo autonomamente", "Me organizo por mi cuenta"),
-      selfArrangedSub: p(
-        "Prenoto per conto mio, dove preferisco.",
-        "Reservo por mi cuenta, donde prefiera.",
-      ),
-    },
   },
 
   success: {

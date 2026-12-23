@@ -5,7 +5,6 @@ import { AnimatePresence, motion } from "framer-motion";
 import { Check } from "lucide-react";
 import { useLocale } from "next-intl";
 
-import { Link } from "@/i18n/navigation";
 import Section from "@/components/ui/Section";
 import Input from "@/components/ui/Input";
 import Textarea from "@/components/ui/Textarea";
@@ -17,16 +16,10 @@ import { usePhase } from "@/components/layout/PhaseProvider";
 import { useM } from "@/i18n/use-messages";
 import { rsvpMessages } from "@/i18n/messages/rsvp";
 import { fill } from "@/i18n/pair";
-import { hotelSummary } from "@/data/hotel-labels";
 import CommunityJoin from "@/components/viaggio/CommunityJoin";
 
 import { submitRsvp, type RsvpState } from "@/lib/rsvp/actions";
-import { isPastRsvpDeadline, rsvpDeadlineLabel } from "@/lib/rsvp/deadline";
-import {
-  HOTEL_SECTION_ENABLED,
-  HOTEL_SELF_ARRANGED,
-  hotels,
-} from "@/data/hotels";
+import { rsvpDeadlineLabel } from "@/lib/rsvp/deadline";
 
 const INITIAL: RsvpState = { status: "idle" };
 
@@ -76,11 +69,6 @@ export default function Form() {
 
   const [attending, setAttending] = useState<boolean | null>(null);
   const [guests, setGuests] = useState(1);
-  const [hotel, setHotel] = useState<string>("");
-
-  // Calcolato lato client: chi apre la pagina dopo la scadenza non vede
-  // la scelta dell'hotel (il server la ignora comunque).
-  const [pastDeadline] = useState(() => isPastRsvpDeadline());
 
   const errorRef = useRef<HTMLParagraphElement>(null);
 
@@ -236,96 +224,6 @@ export default function Form() {
                           error={errors.dietary}
                         />
                       </div>
-
-                      {/* Alloggio: nascosto finché la sezione hotel è spenta. */}
-
-                      {HOTEL_SECTION_ENABLED && (
-                      <fieldset className="mt-12 border-0 p-0">
-                        <legend className="mb-2 text-xs uppercase tracking-[0.34em] text-secondary">
-                          {t.lodging.legend}
-                        </legend>
-
-                        {pastDeadline ? (
-                          <p className="mt-4 border border-border bg-panel-photo px-6 py-5 text-sm leading-7 text-secondary">
-                            {fill(t.lodging.pastDeadline, { date })}
-                          </p>
-                        ) : (
-                          <>
-                            <input type="hidden" name="hotel" value={hotel} />
-
-                            <p className="mb-6 text-[13px] leading-6 text-secondary">
-                              {fill(t.lodging.note, { date })}{" "}
-                              <Link
-                                href="/viaggio#hotel"
-                                className="underline underline-offset-4"
-                              >
-                                {t.lodging.seeHotels}
-                              </Link>
-                              .
-                            </p>
-
-                            <div
-                              role="radiogroup"
-                              aria-label={t.lodging.label}
-                              className="grid gap-3"
-                            >
-                              {[
-                                ...hotels.map((h) => ({
-                                  id: h.id,
-                                  title: h.name,
-                                  subtitle: hotelSummary(h, locale),
-                                })),
-                                {
-                                  id: HOTEL_SELF_ARRANGED,
-                                  title: t.lodging.selfArranged,
-                                  subtitle: t.lodging.selfArrangedSub,
-                                },
-                              ].map((option) => (
-                                <button
-                                  key={option.id}
-                                  type="button"
-                                  role="radio"
-                                  aria-checked={hotel === option.id}
-                                  onClick={() => setHotel(option.id)}
-                                  className={`flex items-center justify-between gap-4 rounded-tile border px-6 py-4 text-left transition-colors duration-300 ${
-                                    hotel === option.id
-                                      ? "border-primary bg-[#faf8f3]"
-                                      : "border-border bg-white hover:border-primary/50"
-                                  }`}
-                                >
-                                  <span>
-                                    <span className="block font-heading text-xl text-primary">
-                                      {option.title}
-                                    </span>
-                                    <span className="mt-1 block text-[13px] text-secondary">
-                                      {option.subtitle}
-                                    </span>
-                                  </span>
-
-                                  <span
-                                    aria-hidden="true"
-                                    className={`h-4 w-4 shrink-0 rounded-full border ${
-                                      hotel === option.id
-                                        ? "border-primary bg-primary"
-                                        : "border-border"
-                                    }`}
-                                  />
-                                </button>
-                              ))}
-                            </div>
-
-                            {errors.hotel && (
-                              <p
-                                role="alert"
-                                className="mt-4 text-[13px] text-[#a4553f]"
-                              >
-                                {errors.hotel}
-                              </p>
-                            )}
-                          </>
-                        )}
-                      </fieldset>
-                      )}
                     </motion.div>
                   )}
                 </AnimatePresence>

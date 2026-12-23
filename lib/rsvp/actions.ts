@@ -4,10 +4,8 @@ import { clientIp } from "@/lib/request";
 import { defaultLocale, isLocale } from "@/i18n/locales";
 import { rsvpErrors } from "@/i18n/messages/rsvp";
 import { resolve } from "@/i18n/pair";
-import { HOTEL_SECTION_ENABLED } from "@/data/hotels";
 import { isRsvpClosed } from "@/lib/temporal";
 import { currentTemporalContext } from "@/lib/temporal-now";
-import { isPastRsvpDeadline } from "./deadline";
 import { parseRsvp, type RsvpFieldErrors } from "./schema";
 import {
   DuplicateRsvpError,
@@ -47,10 +45,9 @@ export async function submitRsvp(
     attending: formData.get("attending"),
     partySize: formData.get("partySize"),
     dietary: formData.get("dietary"),
-    hotel: formData.get("hotel"),
     message: formData.get("message"),
     },
-    { hotelRequired: HOTEL_SECTION_ENABLED && !isPastRsvpDeadline(), locale },
+    { locale },
   );
 
   if (!parsed.ok) {

@@ -103,8 +103,8 @@ export const hotelMessages = {
       {
         title: p("Confermi entro il {date}", "Confirmas antes del {date}"),
         text: p(
-          "Nel modulo RSVP ci indichi dove dormirai: ci serve per organizzare la navetta.",
-          "En el formulario RSVP nos indicas dónde te alojarás: nos sirve para organizar el transporte.",
+          "Compili il modulo RSVP: per noi è importante sapere quanti saremo.",
+          "Completas el formulario RSVP: para nosotros es importante saber cuántos seremos.",
         ),
       },
     ],
@@ -123,8 +123,8 @@ export const hotelMessages = {
       {
         question: p("Posso dormire altrove?", "¿Puedo alojarme en otro lugar?"),
         answer: p(
-          "Certo. Nel modulo RSVP puoi scegliere \"Mi organizzo autonomamente\" e prenotare dove preferisci, per esempio su Airbnb o Booking.",
-          "Por supuesto. En el formulario RSVP puedes elegir \"Me organizo por mi cuenta\" y reservar donde prefieras, por ejemplo en Airbnb o Booking.",
+          "Certo, puoi prenotare dove preferisci, per esempio su Airbnb o Booking. Le zone più comode sono Cannigione, Arzachena, Baja Sardinia e Palau.",
+          "Por supuesto, puedes reservar donde prefieras, por ejemplo en Airbnb o Booking. Las zonas más cómodas son Cannigione, Arzachena, Baja Sardinia y Palau.",
         ),
       },
       {
